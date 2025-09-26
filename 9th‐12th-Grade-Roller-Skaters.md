@@ -1,0 +1,1 @@
+The 9th-12th Grade Roller Skaters will be diving into the scientific and engineering practice framework to spot any negative effects on children’s emotional and psychological health. Even before they can talk, kids pick up on the emotional vibe of their home. So, when they perform, judges will be watching their angles, body language, and facial expressions closely!
