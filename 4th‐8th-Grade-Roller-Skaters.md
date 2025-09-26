@@ -1,0 +1,1 @@
+The 4th-8th Grade Roller Skaters are going to dive into the scientific practice framework, focusing on the technical skills of both Ladies and Men Roller Skaters to build strength. Kids who are growing up in environments that aren’t always supportive will be judged on how well they can capture their speed, which is all about how well they can move through space.
